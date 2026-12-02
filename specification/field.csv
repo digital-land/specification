@@ -157,7 +157,6 @@ n,,hash,,,,endpoints,,,Endpoints,endpoint,,,,value,,
 1,,datetime,entry date of the data,,,entry-date,"Enter the date you created or modified the data.
 ",,Entry date,datetime,,,,value,,
 1,,integer,entry number in a processed resource,,,entry-number,,,Entry number,number,,,,value,,
-1,,string,,,,environment,"Indicates which environments the dataset is available in. One of `development`, `staging` or `production`. Each value includes the environments before it: `production` means available in production, staging and development; `staging` means available in staging and development; `development` means available in development only. If not set, the dataset is not available in any environment.",,Environment,identifier,,,,value,,
 1,,string,,,,esd-inventory,,,ESD inventory,identifier,,,,value,,
 1,,datetime,The estimated latest date for the entity.,,,estimated-period-end-date,,,Estimated period end date,period-end-date,,,,value,,
 1,,datetime,The estimated earliest date for the entity.,,,estimated-period-start-date,,,Estimated period start date,period-start-date,,,,value,,
