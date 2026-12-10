@@ -157,6 +157,7 @@ n,,hash,,,,endpoints,,,Endpoints,endpoint,,,,value,,
 1,,datetime,entry date of the data,,,entry-date,"Enter the date you created or modified the data.
 ",,Entry date,datetime,,,,value,,
 1,,integer,entry number in a processed resource,,,entry-number,,,Entry number,number,,,,value,,
+1,,string,"The environments an endpoint is collected in. Blank or production means every environment, staging means development and staging, and development means development only.",,2026-12-10,environment,,,Environment,string,,,,value,,
 1,,string,,,,esd-inventory,,,ESD inventory,identifier,,,,value,,
 1,,datetime,The estimated latest date for the entity.,,,estimated-period-end-date,,,Estimated period end date,period-end-date,,,,value,,
 1,,datetime,The estimated earliest date for the entity.,,,estimated-period-start-date,,,Estimated period start date,period-start-date,,,,value,,
