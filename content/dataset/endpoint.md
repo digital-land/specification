@@ -15,6 +15,7 @@ fields:
   - field: endpoint
   - field: endpoint-url
   - field: entry-date
+  - field: environment
   - field: parameters
   - field: plugin
   - field: start-date
