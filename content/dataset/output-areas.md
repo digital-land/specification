@@ -5,8 +5,8 @@ consideration: output-areas
 dataset: output-areas
 description: The lowest level of geographical area for census statistics. Each Output Area is made up of between 40 and 250 households and a usually resident population of between 100 and 625 persons.
 end-date: ''
-entity-maximum: '66000000'
-entity-minimum: '69999999'
+entity-maximum: '69999999'
+entity-minimum: '60000000'
 entry-date: ''
 fields:
   - field: reference
