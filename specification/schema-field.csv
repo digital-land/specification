@@ -2090,6 +2090,13 @@ lookup,prefix
 lookup,resource
 lookup,start-date
 lookup,reference
+lower-layer-super-output-areas,reference
+lower-layer-super-output-areas,entry-date
+lower-layer-super-output-areas,start-date
+lower-layer-super-output-areas,end-date
+lower-layer-super-output-areas,entity
+lower-layer-super-output-areas,prefix
+lower-layer-super-output-areas,notes
 main-river,categories
 main-river,documentation-url
 main-river,end-date
@@ -2122,6 +2129,13 @@ metropolitan-open-land,point
 metropolitan-open-land,prefix
 metropolitan-open-land,reference
 metropolitan-open-land,start-date
+middle-layer-super-output-areas,reference
+middle-layer-super-output-areas,entry-date
+middle-layer-super-output-areas,start-date
+middle-layer-super-output-areas,end-date
+middle-layer-super-output-areas,entity
+middle-layer-super-output-areas,prefix
+middle-layer-super-output-areas,notes
 mineral-safeguarding-area,categories
 mineral-safeguarding-area,documentation-url
 mineral-safeguarding-area,end-date
