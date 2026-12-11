@@ -9,8 +9,13 @@ entity-maximum: ''
 entity-minimum: ''
 entry-date: ''
 fields:
-  - field: code
-  - field: operation-date
+  - field: reference
+  - field: entry-date
+  - field: start-date
+  - field: end-date
+  - field: entity
+  - field: prefix
+  - field: notes
 key-field: ''
 licence: ogl3
 name: Output Area boundaries
