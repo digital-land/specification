@@ -46,3 +46,4 @@ missing reference,critical,Missing Reference,References are required in the data
 smaller than expected,warning,Value smaller than expected,"The value is smaller than expected for the field and may have been supplied in the wrong units, for example square metres instead of hectares.",external,accuracy,,
 larger than expected,warning,Value larger than expected,"The value is larger than expected for the field and may have been supplied in the wrong units, for example square metres instead of hectares.",external,accuracy,,
 max less than min,error,Maximum less than minimum,The maximum value is less than the minimum value given for the same entry.,external,consistency,consistency error,3
+start-date before designation-date,warning,Start date before designation date,The start date is earlier than the designation date given for the same entry.,external,validity,,
