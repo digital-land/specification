@@ -281,6 +281,8 @@ n,,string,list of Local Planning Authorities,,,local-planning-authorities,,,Loca
 1,,string,,,,long-protected-woodland,,,Long protected woodland,geography,,,,geography,,
 1,,longitude,,2020-07-30,,longitude,,,Longitude,value,point,,,value,,
 1,,string,Lookup entities,,,lookup,,,Lookup,specification,,,,specification,,
+1,,string,,,,lower-layer-super-output-area,,,Lower layer Super Output Area (LSOA),statistical-geography,,,,geography,,
+n,,string,,,,lower-layer-super-output-areas,,,Lower layer Super Output Areas (LSOAs),statistical-geography,,,,geography,,
 1,,datetime,"The date a tree preservation order was ""made"". From this date the included tree(s), from a planning perspective, are considered to be covered by a tree preservation order.",,2023-09-08,made-date,,,Made date,datetime,,,,value,,
 1,,string,,,,main-river,,,Main river,geography,,,,geography,,
 1,,integer,,,,maximum-net-dwellings,,,Maximum net dwellings,dwelling-count,,,,value,,
@@ -289,6 +291,8 @@ n,,string,list of Local Planning Authorities,,,local-planning-authorities,,,Loca
 1,,string,customized message on issue list,,,message,,,Message,text,,,,value,,
 1,,string,A metric,,,metric,,,metric,metric,,,,metric,,
 1,,string,,,,metropolitan-open-land,,,Metropolitan open land,geography,,,,geography,,
+1,,string,,,,middle-layer-super-output-area,,,Middle layer Suprt Output Area (OA),statistical-geography,,,,geography,,
+n,,string,,,,middle-layer-super-output-areas,,,Middle layer Super Output Areas (LSOAs),statistical-geography,,,,geography,,
 1,,string,The Multipurpose Internet Mail Extensions type assigned to a resource,,,mime-type,,,MIME Type,category,,,,category,,
 n,,string,list of Mineral Planning Authorities,,,mineral-planning-authorities,,,Mineral Planning Authorities,mineral-planning-authority,,,,geography,,
 1,,string,Mineral Planning Authority boundary,,,mineral-planning-authority,,,Mineral Planning Authority,geography,,,,geography,,
@@ -345,6 +349,8 @@ You may leave this value blank when the list of organisations is just the single
 1,,url,,2019-10-31,,OrganisationURI,"[Find your organisation in this list](https://www.planning.data.gov.uk/organisation)
 and enter the corresponding Open Data Communities URI.
 ",,OrganisationURI,url,,,,value,,
+1,,string,,,,output-area,,,Output Area (OA),statistical-geography,,,,geography,,
+n,,string,,,,output-areas,,,Output Area (OA),statistical-geography,,,,geography,,
 1,,string,,,,ownership-status,,,Ownership status,category,,,,category,,
 1,,string,,2019-10-31,,OwnershipStatus,,,OwnershipStatus,value,ownership-status,,,value,,
 1,,json,"Colour, opacity and other paint options for displaying the dataset on a map",,,paint-options,,,Paint options,value,,,,value,,
