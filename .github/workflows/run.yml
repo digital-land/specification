@@ -17,14 +17,11 @@ on:
         type: environment
         description: The environment to deploy to.
 
-env:
-  DLB_BOT_EMAIL: ${{ secrets.DLB_BOT_EMAIL }}
-  DLB_BOT_TOKEN: ${{ secrets.DLB_BOT_TOKEN }}
-  DLB_BOT_USERNAME: ${{ secrets.DLB_BOT_USERNAME }}
-
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
     - uses: actions/checkout@v6
     - uses: actions/setup-python@v6
@@ -36,9 +33,8 @@ jobs:
 
     - name: Setup git
       run: |
-        git config user.email "${DLB_BOT_EMAIL}"
-        git config user.name "${DLB_BOT_USERNAME}"
-        git remote set-url origin https://${DLB_BOT_USERNAME}:${DLB_BOT_TOKEN}@github.com/${GITHUB_REPOSITORY}.git
+        git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+        git config user.name "github-actions[bot]"
         git checkout "$GITHUB_REF_NAME"
 
     - name: Update makerules
@@ -70,6 +66,8 @@ jobs:
 
   detect-environments:
     runs-on: ubuntu-latest
+    permissions:
+      actions: read
     outputs:
       environments: ${{ steps.environments.outputs.result }}
     steps:
